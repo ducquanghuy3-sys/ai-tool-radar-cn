@@ -1,5 +1,30 @@
 window.AUTO_POSTS = [
   {
+    "id": "auto-github-blog-more-agents-fewer-blind-spots-inside-github-copilot-code-review",
+    "title": "GitHub Copilot Agent 更新：云端执行速度和工作流继续优化",
+    "originalTitle": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+    "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+    "source": "github.blog",
+    "tag": "AI 自动化",
+    "type": "自动发布",
+    "score": 158,
+    "comments": 0,
+    "hoursAgo": 0,
+    "editor": "自动中文编辑",
+    "summary": "这条和 Agent、自动化或团队流程有关，适合判断能不能在一周内试用或改造成自己的流程。",
+    "audience": [
+      "AI 工具重度用户",
+      "团队流程负责人",
+      "需要跟踪一手变化的人"
+    ],
+    "commentsSample": [
+      [
+        "自动中文编辑",
+        "原题：More agents, fewer blind spots: Inside GitHub Copilot code review。来源：GitHub Blog。已自动改写为中文标题和中文判断。"
+      ]
+    ]
+  },
+  {
     "id": "auto-github-blog-octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agen",
     "title": "github.blog 发布 AI 工具更新，适合判断是否纳入日常流程",
     "originalTitle": "Octoverse: Commits, pushes, reach new highs in 2026 as developers build with agents",
@@ -71,56 +96,6 @@ window.AUTO_POSTS = [
       [
         "自动中文编辑",
         "原题：GPT‑6 Cyber: Advancing the frontier of aligned cybersecurity agents Product Nov 5, 2026。来源：OpenAI Product。已自动改写为中文标题和中文判断。"
-      ]
-    ]
-  },
-  {
-    "id": "auto-github-blog-build-once-run-on-any-agent-a-practical-guide-to-agent-skills",
-    "title": "github.blog 发布 AI 工具更新，适合判断是否纳入日常流程",
-    "originalTitle": "Build once, run on any agent: A practical guide to agent skills",
-    "url": "https://github.blog/ai-and-ml/github-copilot/build-once-run-on-any-agent-a-practical-guide-to-agent-skills/",
-    "source": "github.blog",
-    "tag": "AI 自动化",
-    "type": "自动发布",
-    "score": 142,
-    "comments": 0,
-    "hoursAgo": 0,
-    "editor": "自动中文编辑",
-    "summary": "这条和 Agent、自动化或团队流程有关，适合判断能不能在一周内试用或改造成自己的流程。",
-    "audience": [
-      "AI 工具重度用户",
-      "团队流程负责人",
-      "需要跟踪一手变化的人"
-    ],
-    "commentsSample": [
-      [
-        "自动中文编辑",
-        "原题：Build once, run on any agent: A practical guide to agent skills。来源：GitHub Blog。已自动改写为中文标题和中文判断。"
-      ]
-    ]
-  },
-  {
-    "id": "auto-github-blog-copilot-code-review-billing-will-default-to-the-organization",
-    "title": "Copilot code review billing will default to the organization：计费方式变化，重度用户需要重新算账",
-    "originalTitle": "Copilot code review billing will default to the organization",
-    "url": "https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization",
-    "source": "github.blog",
-    "tag": "成本优化",
-    "type": "自动发布",
-    "score": 142,
-    "comments": 0,
-    "hoursAgo": 0,
-    "editor": "自动中文编辑",
-    "summary": "这会直接影响个人和团队的 AI 工具成本。Agent 工作越长、调用越多，预算管理就越不能只看月费。",
-    "audience": [
-      "AI 工具重度用户",
-      "团队预算负责人",
-      "需要管理 Copilot 或 Agent 成本的人"
-    ],
-    "commentsSample": [
-      [
-        "自动中文编辑",
-        "原题：Copilot code review billing will default to the organization。来源：GitHub Blog。已自动改写为中文标题和中文判断。"
       ]
     ]
   },
@@ -321,6 +296,31 @@ window.AUTO_POSTS = [
       [
         "自动中文编辑",
         "原题：How to choose the next safe step in application modernization。来源：GitHub Blog。已自动改写为中文标题和中文判断。"
+      ]
+    ]
+  },
+  {
+    "id": "auto-github-blog-automation-and-more-in-github-copilot-for-jetbrains",
+    "title": "github.blog 发布 AI 工具更新，适合判断是否纳入日常流程",
+    "originalTitle": "Automation and more in GitHub Copilot for JetBrains",
+    "url": "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains",
+    "source": "github.blog",
+    "tag": "AI 自动化",
+    "type": "自动发布",
+    "score": 126,
+    "comments": 0,
+    "hoursAgo": 0,
+    "editor": "自动中文编辑",
+    "summary": "这条和 Agent、自动化或团队流程有关，适合判断能不能在一周内试用或改造成自己的流程。",
+    "audience": [
+      "AI 工具重度用户",
+      "团队流程负责人",
+      "需要跟踪一手变化的人"
+    ],
+    "commentsSample": [
+      [
+        "自动中文编辑",
+        "原题：Automation and more in GitHub Copilot for JetBrains。来源：GitHub Blog。已自动改写为中文标题和中文判断。"
       ]
     ]
   },
