@@ -325,10 +325,10 @@ window.AUTO_POSTS = [
     ]
   },
   {
-    "id": "auto-github-blog-how-to-choose-the-next-safe-step-in-application-modernization",
-    "title": "github.blog 发布 AI 工具更新，适合判断是否纳入日常流程",
-    "originalTitle": "How to choose the next safe step in application modernization",
-    "url": "https://github.blog/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/",
+    "id": "auto-github-blog-changes-to-github-copilot-individual-plans",
+    "title": "GitHub 调整 Copilot 个人计划，使用限制需要重新关注",
+    "originalTitle": "Changes to GitHub Copilot Individual plans",
+    "url": "https://github.blog/news-insights/company-news/changes-to-github-copilot-individual-plans/",
     "source": "github.blog",
     "tag": "AI 自动化",
     "type": "自动发布",
@@ -336,7 +336,7 @@ window.AUTO_POSTS = [
     "comments": 0,
     "hoursAgo": 0,
     "editor": "自动中文编辑",
-    "summary": "这条和 Agent、自动化或团队流程有关，适合判断能不能在一周内试用或改造成自己的流程。",
+    "summary": "这会影响个人用户的使用额度和升级判断。重度用户需要重新看限制、价格和替代方案。",
     "audience": [
       "AI 工具重度用户",
       "团队流程负责人",
@@ -345,7 +345,7 @@ window.AUTO_POSTS = [
     "commentsSample": [
       [
         "自动中文编辑",
-        "原题：How to choose the next safe step in application modernization。来源：GitHub Blog。已自动改写为中文标题和中文判断。"
+        "原题：Changes to GitHub Copilot Individual plans。来源：GitHub Blog。已自动改写为中文标题和中文判断。"
       ]
     ]
   }
