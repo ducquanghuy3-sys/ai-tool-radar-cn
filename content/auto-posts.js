@@ -300,31 +300,6 @@ window.AUTO_POSTS = [
     ]
   },
   {
-    "id": "auto-anthropic-com-barclays-scales-claude-to-upgrade-operations-and-improve-client-experience",
-    "title": "anthropic.com 发布 Claude 相关更新，重点看真实工作流影响",
-    "originalTitle": "Barclays scales Claude to upgrade operations and improve client experience",
-    "url": "https://www.anthropic.com/news/barclays-scales-claude",
-    "source": "anthropic.com",
-    "tag": "Claude Code",
-    "type": "自动发布",
-    "score": 134,
-    "comments": 0,
-    "hoursAgo": 0,
-    "editor": "自动中文编辑",
-    "summary": "这条和 AI 编程工具的能力边界有关，适合开发者和团队负责人评估是否更新工作流。",
-    "audience": [
-      "开发者",
-      "研发团队负责人",
-      "AI 编程工具用户"
-    ],
-    "commentsSample": [
-      [
-        "自动中文编辑",
-        "原题：Barclays scales Claude to upgrade operations and improve client experience。来源：Anthropic News。已自动改写为中文标题和中文判断。"
-      ]
-    ]
-  },
-  {
     "id": "auto-github-blog-changes-to-github-copilot-individual-plans",
     "title": "GitHub 调整 Copilot 个人计划，使用限制需要重新关注",
     "originalTitle": "Changes to GitHub Copilot Individual plans",

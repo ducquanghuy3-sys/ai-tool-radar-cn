@@ -1,9 +1,9 @@
 window.HERMES_REPORT = {
   "agent": "Hermes",
-  "ranAt": "2026-12-10T15:09:47.688Z",
+  "ranAt": "2026-12-11T16:11:08.518Z",
   "status": "ok",
-  "publishedCount": 14,
-  "reviewCount": 8,
+  "publishedCount": 13,
+  "reviewCount": 9,
   "publishedTitles": [
     "GitHub Copilot Agent 更新：云端执行速度和工作流继续优化",
     "GitHub Copilot Agent 更新：云端执行速度和工作流继续优化",
@@ -17,7 +17,6 @@ window.HERMES_REPORT = {
     "anthropic.com 发布 Claude 相关更新，重点看真实工作流影响",
     "anthropic.com 发布 Claude 相关更新，重点看真实工作流影响",
     "anthropic.com 发布 Claude 相关更新，重点看真实工作流影响",
-    "anthropic.com 发布 Claude 相关更新，重点看真实工作流影响",
     "GitHub 调整 Copilot 个人计划，使用限制需要重新关注"
   ],
   "reviewTitles": [
@@ -28,7 +27,8 @@ window.HERMES_REPORT = {
     "blog.google 发布 AI 工具更新，适合判断是否纳入日常流程",
     "blog.google 发布 AI 工具更新，适合判断是否纳入日常流程",
     "blog.google 发布 AI 工具更新，适合判断是否纳入日常流程",
-    "blog.google 发布 AI 工具更新，适合判断是否纳入日常流程"
+    "blog.google 发布 AI 工具更新，适合判断是否纳入日常流程",
+    "news.ycombinator.com 发布 AI 工具更新，适合判断是否纳入日常流程"
   ],
   "stages": [
     "抓取来源",
