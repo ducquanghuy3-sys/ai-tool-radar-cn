@@ -125,6 +125,31 @@ window.AUTO_POSTS = [
     ]
   },
   {
+    "id": "auto-github-blog-decision-models-in-github-copilot",
+    "title": "github.blog 发布 AI 工具更新，适合判断是否纳入日常流程",
+    "originalTitle": "Decision models in GitHub Copilot",
+    "url": "https://github.blog/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+    "source": "github.blog",
+    "tag": "模型发布",
+    "type": "自动发布",
+    "score": 142,
+    "comments": 0,
+    "hoursAgo": 0,
+    "editor": "自动中文编辑",
+    "summary": "这条涉及模型能力变化，重点看它会影响哪些具体任务，而不是只看参数和榜单。",
+    "audience": [
+      "AI 工具重度用户",
+      "团队流程负责人",
+      "需要跟踪一手变化的人"
+    ],
+    "commentsSample": [
+      [
+        "自动中文编辑",
+        "原题：Decision models in GitHub Copilot。来源：GitHub Blog。已自动改写为中文标题和中文判断。"
+      ]
+    ]
+  },
+  {
     "id": "auto-openai-com-introducing-chatgpt-for-sales-product-nov-17-2026",
     "title": "openai.com 发布 AI 工具更新，适合判断是否纳入日常流程",
     "originalTitle": "Introducing ChatGPT for Sales Product Nov 17, 2026",
@@ -271,31 +296,6 @@ window.AUTO_POSTS = [
       [
         "自动中文编辑",
         "原题：Anthropic invests $100 million to train 10,000 engineers and tackle the enterprise AI talent gap。来源：Anthropic News。已自动改写为中文标题和中文判断。"
-      ]
-    ]
-  },
-  {
-    "id": "auto-github-blog-changes-to-github-copilot-individual-plans",
-    "title": "GitHub 调整 Copilot 个人计划，使用限制需要重新关注",
-    "originalTitle": "Changes to GitHub Copilot Individual plans",
-    "url": "https://github.blog/news-insights/company-news/changes-to-github-copilot-individual-plans/",
-    "source": "github.blog",
-    "tag": "AI 自动化",
-    "type": "自动发布",
-    "score": 126,
-    "comments": 0,
-    "hoursAgo": 0,
-    "editor": "自动中文编辑",
-    "summary": "这会影响个人用户的使用额度和升级判断。重度用户需要重新看限制、价格和替代方案。",
-    "audience": [
-      "AI 工具重度用户",
-      "团队流程负责人",
-      "需要跟踪一手变化的人"
-    ],
-    "commentsSample": [
-      [
-        "自动中文编辑",
-        "原题：Changes to GitHub Copilot Individual plans。来源：GitHub Blog。已自动改写为中文标题和中文判断。"
       ]
     ]
   },
