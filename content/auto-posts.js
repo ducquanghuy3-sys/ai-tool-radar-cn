@@ -25,31 +25,6 @@ window.AUTO_POSTS = [
     ]
   },
   {
-    "id": "auto-openai-com-advancing-computer-use-agents-for-healthcare-teams-product-nov-16-2026",
-    "title": "openai.com 发布 AI 工具更新，适合判断是否纳入日常流程",
-    "originalTitle": "Advancing computer-use agents for healthcare teams Product Nov 16, 2026",
-    "url": "https://openai.com/index/advancing-computer-use-for-healthcare-teams/",
-    "source": "openai.com",
-    "tag": "AI 自动化",
-    "type": "自动发布",
-    "score": 150,
-    "comments": 0,
-    "hoursAgo": 0,
-    "editor": "自动中文编辑",
-    "summary": "这条和 Agent、自动化或团队流程有关，适合判断能不能在一周内试用或改造成自己的流程。",
-    "audience": [
-      "AI 工具重度用户",
-      "团队流程负责人",
-      "需要跟踪一手变化的人"
-    ],
-    "commentsSample": [
-      [
-        "自动中文编辑",
-        "原题：Advancing computer-use agents for healthcare teams Product Nov 16, 2026。来源：OpenAI Product。已自动改写为中文标题和中文判断。"
-      ]
-    ]
-  },
-  {
     "id": "auto-github-blog-how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks",
     "title": "GitHub Copilot Agent 更新：云端执行速度和工作流继续优化",
     "originalTitle": "How GitHub Copilot Fusion can save energy on coding agent tasks",
@@ -200,6 +175,31 @@ window.AUTO_POSTS = [
     ]
   },
   {
+    "id": "auto-github-blog-these-are-the-copilot-skills-github-employees-use-every-day",
+    "title": "github.blog 发布 AI 工具更新，适合判断是否纳入日常流程",
+    "originalTitle": "These are the Copilot skills GitHub employees use every day",
+    "url": "https://github.blog/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+    "source": "github.blog",
+    "tag": "AI 自动化",
+    "type": "自动发布",
+    "score": 126,
+    "comments": 0,
+    "hoursAgo": 0,
+    "editor": "自动中文编辑",
+    "summary": "这条和 Agent、自动化或团队流程有关，适合判断能不能在一周内试用或改造成自己的流程。",
+    "audience": [
+      "AI 工具重度用户",
+      "团队流程负责人",
+      "需要跟踪一手变化的人"
+    ],
+    "commentsSample": [
+      [
+        "自动中文编辑",
+        "原题：These are the Copilot skills GitHub employees use every day。来源：GitHub Blog。已自动改写为中文标题和中文判断。"
+      ]
+    ]
+  },
+  {
     "id": "auto-github-blog-how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilo",
     "title": "github.blog 发布 AI 工具更新，适合判断是否纳入日常流程",
     "originalTitle": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
@@ -225,31 +225,6 @@ window.AUTO_POSTS = [
     ]
   },
   {
-    "id": "auto-github-blog-how-to-use-evals-to-make-github-copilot-more-effective",
-    "title": "github.blog 发布 AI 工具更新，适合判断是否纳入日常流程",
-    "originalTitle": "How to use evals to make GitHub Copilot more effective",
-    "url": "https://github.blog/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
-    "source": "github.blog",
-    "tag": "AI 自动化",
-    "type": "自动发布",
-    "score": 126,
-    "comments": 0,
-    "hoursAgo": 0,
-    "editor": "自动中文编辑",
-    "summary": "这条和 Agent、自动化或团队流程有关，适合判断能不能在一周内试用或改造成自己的流程。",
-    "audience": [
-      "AI 工具重度用户",
-      "团队流程负责人",
-      "需要跟踪一手变化的人"
-    ],
-    "commentsSample": [
-      [
-        "自动中文编辑",
-        "原题：How to use evals to make GitHub Copilot more effective。来源：GitHub Blog。已自动改写为中文标题和中文判断。"
-      ]
-    ]
-  },
-  {
     "id": "auto-openai-com-bringing-dots-to-more-people-in-chatgpt-product-dec-2-2026",
     "title": "openai.com 发布 AI 工具更新，适合判断是否纳入日常流程",
     "originalTitle": "Bringing dots to more people in ChatGPT Product Dec 2, 2026",
@@ -271,31 +246,6 @@ window.AUTO_POSTS = [
       [
         "自动中文编辑",
         "原题：Bringing dots to more people in ChatGPT Product Dec 2, 2026。来源：OpenAI Product。已自动改写为中文标题和中文判断。"
-      ]
-    ]
-  },
-  {
-    "id": "auto-openai-com-more-ways-to-move-care-forward-with-chatgpt-for-healthcare-product-nov-16-2026",
-    "title": "openai.com 发布 AI 工具更新，适合判断是否纳入日常流程",
-    "originalTitle": "More ways to move care forward with ChatGPT for Healthcare Product Nov 16, 2026",
-    "url": "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare/",
-    "source": "openai.com",
-    "tag": "模型发布",
-    "type": "自动发布",
-    "score": 116,
-    "comments": 0,
-    "hoursAgo": 0,
-    "editor": "自动中文编辑",
-    "summary": "这条涉及模型能力变化，重点看它会影响哪些具体任务，而不是只看参数和榜单。",
-    "audience": [
-      "AI 工具重度用户",
-      "团队流程负责人",
-      "需要跟踪一手变化的人"
-    ],
-    "commentsSample": [
-      [
-        "自动中文编辑",
-        "原题：More ways to move care forward with ChatGPT for Healthcare Product Nov 16, 2026。来源：OpenAI Product。已自动改写为中文标题和中文判断。"
       ]
     ]
   },
