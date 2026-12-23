@@ -1,19 +1,19 @@
 window.HERMES_REPORT = {
   "agent": "Hermes",
-  "ranAt": "2026-12-22T07:24:04.835Z",
+  "ranAt": "2026-12-23T06:57:29.293Z",
   "status": "ok",
   "publishedCount": 11,
-  "reviewCount": 8,
+  "reviewCount": 9,
   "publishedTitles": [
+    "github.blog 发布 AI 工具更新，适合判断是否纳入日常流程",
     "github.blog 发布 AI 工具更新，适合判断是否纳入日常流程",
     "GitHub Copilot Agent 更新：云端执行速度和工作流继续优化",
     "GitHub Copilot 改成按用量计费，重度用户要重新算账",
+    "anthropic.com 发布 Claude 相关更新，重点看真实工作流影响",
+    "anthropic.com 发布 Claude 相关更新，重点看真实工作流影响",
+    "anthropic.com 发布 Claude 相关更新，重点看真实工作流影响",
+    "github.blog 发布 AI 工具更新，适合判断是否纳入日常流程",
     "openai.com 发布 AI 工具更新，适合判断是否纳入日常流程",
-    "anthropic.com 发布 Claude 相关更新，重点看真实工作流影响",
-    "anthropic.com 发布 Claude 相关更新，重点看真实工作流影响",
-    "anthropic.com 发布 Claude 相关更新，重点看真实工作流影响",
-    "github.blog 发布 AI 工具更新，适合判断是否纳入日常流程",
-    "github.blog 发布 AI 工具更新，适合判断是否纳入日常流程",
     "openai.com 发布 AI 工具更新，适合判断是否纳入日常流程",
     "anthropic.com 发布 Claude 相关更新，重点看真实工作流影响"
   ],
@@ -25,7 +25,8 @@ window.HERMES_REPORT = {
     "blog.google 发布 AI 工具更新，适合判断是否纳入日常流程",
     "blog.google 发布 AI 工具更新，适合判断是否纳入日常流程",
     "blog.google 发布 AI 工具更新，适合判断是否纳入日常流程",
-    "blog.google 发布 AI 工具更新，适合判断是否纳入日常流程"
+    "blog.google 发布 AI 工具更新，适合判断是否纳入日常流程",
+    "news.ycombinator.com 发布 AI 工具更新，适合判断是否纳入日常流程"
   ],
   "stages": [
     "抓取来源",
