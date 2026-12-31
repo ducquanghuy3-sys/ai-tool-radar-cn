@@ -25,6 +25,31 @@ window.AUTO_POSTS = [
     ]
   },
   {
+    "id": "auto-github-blog-coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026",
+    "title": "github.blog 发布 Codex 相关更新，适合开发者评估",
+    "originalTitle": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+    "url": "https://github.blog/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+    "source": "github.blog",
+    "tag": "Codex",
+    "type": "自动发布",
+    "score": 142,
+    "comments": 0,
+    "hoursAgo": 0,
+    "editor": "自动中文编辑",
+    "summary": "这条和 AI 编程工具的能力边界有关，适合开发者和团队负责人评估是否更新工作流。",
+    "audience": [
+      "开发者",
+      "研发团队负责人",
+      "AI 编程工具用户"
+    ],
+    "commentsSample": [
+      [
+        "自动中文编辑",
+        "原题：Coding agents, automation, and Git under the hood: Top blog posts of 2026。来源：GitHub Blog。已自动改写为中文标题和中文判断。"
+      ]
+    ]
+  },
+  {
     "id": "auto-github-blog-niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong",
     "title": "github.blog 发布 AI 工具更新，适合判断是否纳入日常流程",
     "originalTitle": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
@@ -171,31 +196,6 @@ window.AUTO_POSTS = [
       [
         "自动中文编辑",
         "原题：Donating Agent Skills to the Agentic AI Foundation。来源：Anthropic News。已自动改写为中文标题和中文判断。"
-      ]
-    ]
-  },
-  {
-    "id": "auto-github-blog-these-are-the-copilot-skills-github-employees-use-every-day",
-    "title": "github.blog 发布 AI 工具更新，适合判断是否纳入日常流程",
-    "originalTitle": "These are the Copilot skills GitHub employees use every day",
-    "url": "https://github.blog/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
-    "source": "github.blog",
-    "tag": "AI 自动化",
-    "type": "自动发布",
-    "score": 126,
-    "comments": 0,
-    "hoursAgo": 0,
-    "editor": "自动中文编辑",
-    "summary": "这条和 Agent、自动化或团队流程有关，适合判断能不能在一周内试用或改造成自己的流程。",
-    "audience": [
-      "AI 工具重度用户",
-      "团队流程负责人",
-      "需要跟踪一手变化的人"
-    ],
-    "commentsSample": [
-      [
-        "自动中文编辑",
-        "原题：These are the Copilot skills GitHub employees use every day。来源：GitHub Blog。已自动改写为中文标题和中文判断。"
       ]
     ]
   },

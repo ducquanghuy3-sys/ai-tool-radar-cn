@@ -1,18 +1,18 @@
 window.HERMES_REPORT = {
   "agent": "Hermes",
-  "ranAt": "2026-12-30T07:43:54.181Z",
+  "ranAt": "2026-12-31T07:46:48.077Z",
   "status": "ok",
   "publishedCount": 11,
   "reviewCount": 8,
   "publishedTitles": [
     "github.blog 发布 AI 工具更新，适合判断是否纳入日常流程",
+    "github.blog 发布 Codex 相关更新，适合开发者评估",
     "github.blog 发布 AI 工具更新，适合判断是否纳入日常流程",
     "github.blog 发布 AI 工具更新，适合判断是否纳入日常流程",
     "GitHub Copilot 改成按用量计费，重度用户要重新算账",
     "anthropic.com 发布 Claude 相关更新，重点看真实工作流影响",
     "anthropic.com 发布 Claude 相关更新，重点看真实工作流影响",
     "anthropic.com 发布 Claude 相关更新，重点看真实工作流影响",
-    "github.blog 发布 AI 工具更新，适合判断是否纳入日常流程",
     "openai.com 发布 AI 工具更新，适合判断是否纳入日常流程",
     "openai.com 发布 AI 工具更新，适合判断是否纳入日常流程",
     "anthropic.com 发布 Claude 相关更新，重点看真实工作流影响"
