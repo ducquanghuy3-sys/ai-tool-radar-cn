@@ -1,9 +1,9 @@
 {
   "agent": "Hermes",
-  "ranAt": "2026-12-31T07:46:48.077Z",
+  "ranAt": "2027-01-01T07:57:42.847Z",
   "status": "ok",
   "publishedCount": 11,
-  "reviewCount": 8,
+  "reviewCount": 9,
   "publishedTitles": [
     "github.blog 发布 AI 工具更新，适合判断是否纳入日常流程",
     "github.blog 发布 Codex 相关更新，适合开发者评估",
@@ -25,7 +25,8 @@
     "blog.google 发布 AI 工具更新，适合判断是否纳入日常流程",
     "blog.google 发布 AI 工具更新，适合判断是否纳入日常流程",
     "blog.google 发布 AI 工具更新，适合判断是否纳入日常流程",
-    "blog.google 发布 AI 工具更新，适合判断是否纳入日常流程"
+    "blog.google 发布 AI 工具更新，适合判断是否纳入日常流程",
+    "news.ycombinator.com 发布 Claude 相关更新，重点看真实工作流影响"
   ],
   "stages": [
     "抓取来源",
