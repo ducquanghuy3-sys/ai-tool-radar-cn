@@ -96,15 +96,27 @@
     "reason": "需要人工判断是否适合中文读者"
   },
   {
-    "title": "Ask HN: Good alternatives to Claude?",
-    "url": "https://news.ycombinator.com/item?id=51139409",
+    "title": "Ask HN: What tools are you using to avoid AI lock in?",
+    "url": "https://news.ycombinator.com/item?id=51147014",
     "source": "Hacker News",
     "sourceUrl": "https://news.ycombinator.com/",
-    "score": 96,
+    "score": 78,
     "defaultTag": "Agents",
-    "tag": "Claude Code",
-    "chineseTitle": "news.ycombinator.com 发布 Claude 相关更新，重点看真实工作流影响",
-    "chineseSummary": "这条和 AI 编程工具的能力边界有关，适合开发者和团队负责人评估是否更新工作流。",
+    "tag": "Agents",
+    "chineseTitle": "news.ycombinator.com 发布 AI 工具更新，适合判断是否纳入日常流程",
+    "chineseSummary": "这条和 Agent、自动化或团队流程有关，适合判断能不能在一周内试用或改造成自己的流程。",
+    "reason": "需要人工判断是否适合中文读者"
+  },
+  {
+    "title": "Ask HN: What career will you switch to when AI replaces developers?",
+    "url": "https://news.ycombinator.com/item?id=51146328",
+    "source": "Hacker News",
+    "sourceUrl": "https://news.ycombinator.com/",
+    "score": 78,
+    "defaultTag": "Agents",
+    "tag": "Agents",
+    "chineseTitle": "news.ycombinator.com 发布 AI 工具更新，适合判断是否纳入日常流程",
+    "chineseSummary": "这条和 Agent、自动化或团队流程有关，适合判断能不能在一周内试用或改造成自己的流程。",
     "reason": "需要人工判断是否适合中文读者"
   }
 ]
